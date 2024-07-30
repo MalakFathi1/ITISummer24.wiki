@@ -1,9 +1,4 @@
-## [General Client Requirements](Home)
-- [Signup Feature](Signup-Feature)
-- [Login Feature](Login-Feature)
-- [Get Profile](Get-Profile)
-- [User Profile](User-Profile)
-- [Dashboard](Dashboard)
+## General Client Requirements
 
 
 
