@@ -27,3 +27,4 @@
    - Display and edit profile details.
    - Allow password changes.
    - Show success and error messages for updates.
+![IMG_8898](https://github.com/user-attachments/assets/673bf8da-3a84-427b-b274-78465a603f37)
