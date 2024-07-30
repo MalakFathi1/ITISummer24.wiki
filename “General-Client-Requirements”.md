@@ -1,5 +1,5 @@
 ## Pages
-- [General Client Requirements](Home)
+## [General Client Requirements](Home)
 - [Signup Feature](Signup-Feature)
 - [Login Feature](Login-Feature)
 - [Get Profile](Get-Profile)
