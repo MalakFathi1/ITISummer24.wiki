@@ -1,9 +1,9 @@
 ## Pages
 - [General Client Requirements](Home)
 ## [Signup Feature](Signup-Feature)
-- [Login Feature](Login-Feature)
-- [Get Profile](Get-Profile)
-- [User Profile](User-Profile)
+## [Login Feature](Login-Feature)
+## [Get Profile](Get-Profile)
+## [User Profile](User-Profile)
 
 ### General Client Requirements
 
