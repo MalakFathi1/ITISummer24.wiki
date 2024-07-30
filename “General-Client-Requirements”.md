@@ -1,18 +1,29 @@
+## Pages
+- [General Client Requirements](Home)
+- [Signup Feature](Signup-Feature)
+- [Login Feature](Login-Feature)
+- [Get Profile](Get-Profile)
+- [User Profile](User-Profile)
 
 ### General Client Requirements
 
-1. **User Authentication and Authorization**
-   - Implement a secure user authentication and authorization system to support multiple user roles (e.g., admin, user, guest) with encrypted passwords and optional multi-factor authentication (MFA).
+1. **Signup Feature:**
+   - Users must register with `username`, `email`, and `password`.
+   - Passwords are hashed and emails are validated.
+   - Optional email verification.
+   - Provide success and error messages.
 
-2. **Responsive Design**
-   - Ensure the application is fully responsive and works seamlessly across all devices and screen sizes, providing an optimal user experience on desktops, tablets, and smartphones.
+2. **Login Feature:**
+   - Users log in with `username` and `password`.
+   - Authenticate credentials and create a secure session.
+   - Provide success and error messages.
 
-3. **Data Privacy and Compliance**
-   - Adhere to all relevant data privacy laws and regulations (e.g., GDPR, CCPA), ensuring secure collection, processing, and storage of user data with clear privacy policies and user consent mechanisms.
+3. **Get Profile:**
+   - Retrieve user profile data (e.g., `username`, `email`).
+   - Requires authentication.
+   - Handle errors if profile cannot be fetched.
 
-4. **Performance and Scalability**
-   - Ensure the application is performant and can scale to accommodate future growth, with quick load times and the ability to handle increased traffic without performance degradation.
-
-5. **User-Friendly Interface**
-   - Design a user-friendly and intuitive interface, making the application easy to navigate and use with a focus on user experience (UX) design principles.
-![IMG_8898](https://github.com/user-attachments/assets/8a8d96d9-6b06-4a71-a1b9-ddf1bb55b3bd)
+4. **User Profile:**
+   - Display and edit profile details.
+   - Allow password changes.
+   - Show success and error messages for updates.
