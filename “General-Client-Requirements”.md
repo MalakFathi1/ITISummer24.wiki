@@ -1,11 +1,11 @@
-## Pages
 - [General Client Requirements](Home)
+## Pages
 ## [Signup Feature](Signup-Feature)
 ## [Login Feature](Login-Feature)
 ## [Get Profile](Get-Profile)
 ## [User Profile](User-Profile)
 
-### General Client Requirements
+
 
 1. **Signup Feature:**
    - Users must register with `username`, `email`, and `password`.
