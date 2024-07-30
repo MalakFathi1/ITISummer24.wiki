@@ -1,8 +1,9 @@
-- [General Client Requirements](Home)
-## [Signup Feature](Signup-Feature)
-## [Login Feature](Login-Feature)
-## [Get Profile](Get-Profile)
-## [User Profile](User-Profile)
+## [General Client Requirements](Home)
+- [Signup Feature](Signup-Feature)
+- [Login Feature](Login-Feature)
+- [Get Profile](Get-Profile)
+- [User Profile](User-Profile)
+- [Dashboard](Dashboard)
 
 
 
@@ -26,4 +27,10 @@
    - Display and edit profile details.
    - Allow password changes.
    - Show success and error messages for updates.
+
+5. **Dashboard:**
+   - Display personalized content based on user preferences or actions.
+   - Provide quick access to frequently used features.
+   - Use analytics to track user behavior.
+
 ![IMG_8898](https://github.com/user-attachments/assets/673bf8da-3a84-427b-b274-78465a603f37)
